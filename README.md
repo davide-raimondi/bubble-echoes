@@ -2,6 +2,11 @@
 
 *Bubble shooter puzzle game with predictive laser aiming and native touch controls, in a single HTML file.*
 
+
+<p align="center">
+  <img src="https://image.thum.io/get/width/540/https://davide-raimondi.github.io/bubble-echoes/" alt="Schermata di bubble-echoes" width="320" />
+</p>
+
 > Puzzle arcade bubble shooter con mira laser predittiva, sfere speciali e controlli touch nativi, sviluppato in architettura single-file.
 
 [![Gioca Ora](https://img.shields.io/badge/GIOCA%20ORA-Live%20su%20GitHub%20Pages-success?style=for-the-badge&logo=github)](https://davide-raimondi.github.io/bubble-echoes/)
